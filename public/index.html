@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Sana Shahin - Portfolio</title>
+<link rel="stylesheet" href="style.css" />
+<!-- Optional: include font awesome for icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+
+<header>
+  <h1>Sana Shahin</h1>
+  <nav>
+    <a href="#home"><i class="fas fa-home"></i> Home</a>
+    <a href="#education"><i class="fas fa-graduation-cap"></i> Education</a>
+    <a href="#experience"><i class="fas fa-briefcase"></i> Experience</a>
+    <a href="#projects"><i class="fas fa-project-diagram"></i> Projects</a>
+    <a href="#contact"><i class="fas fa-envelope"></i> Contact Me</a>
+  </nav>
+</header>
+
+<!-- Home Section -->
+<section id="home" class="section">
+  <h2><i class="fas fa-user"></i> Professional Summary</h2>
+  <p>
+    I am a dedicated DevOps Engineer with over 5 years of experience in supporting data architecture, automating pipelines, and managing distributed systems in production environments. Skilled in Python, SQL, CI/CD, Kubernetes, and cloud platforms, I am passionate about building reliable, scalable, and secure data platforms. My focus is on automation, incident response, and continuous improvement to ensure high availability and operational excellence.
+  </p>
+  <div style="margin-top: 30px; display: flex; gap: 30px; flex-wrap: wrap;">
+    <!-- Email -->
+    <a href="mailto:sanaateeb1125@gmail.com" style="text-decoration: none; color: inherit; display: flex; align-items: center;">
+      <img src="https://img.icons8.com/ios-filled/50/000000/email.png" alt="Email" width="24" height="24" style="margin-right: 8px;">
+      <span style="font-size: 1.1em;">sanaateeb1125@gmail.com</span>
+    </a>
+    <!-- GitHub -->
+    <a href="https://github.com/sanashahin2225" target="_blank" style="text-decoration: none; color: inherit; display: flex; align-items: center;">
+      <img src="https://img.icons8.com/ios-glyphs/30/000000/github.png" alt="GitHub" width="24" height="24" style="margin-right: 8px;">
+      <span style="font-size: 1.1em;">GitHub Profile</span>
+    </a>
+    <!-- Contact Number -->
+    <div style="display: flex; align-items: center; font-size: 1.1em;">
+      <img src="https://img.icons8.com/ios-filled/50/000000/phone.png" alt="Phone" width="24" height="24" style="margin-right: 8px;">
+      +91 77177 59306
+    </div>
+  </div>
+</section>
+
+<!-- Education Section -->
+<section id="education" class="section">
+  <h2><i class="fas fa-school"></i> Education</h2>
+  <ul>
+    <li>
+      <strong>Bachelor of Information Technology</strong><br/>
+      June 2016 – June 2019<br/>
+      Babu Banarasi Das National Institute of Technology and Management, Lucknow
+    </li>
+    <li>
+      <strong>Diploma in Engineering</strong><br/>
+      Aug 2014 – May 2016<br/>
+      Aligarh Muslim University, Aligarh
+    </li>
+  </ul>
+</section>
+
+<!-- Experience Section -->
+<section id="experience" class="section">
+  <h2><i class="fas fa-briefcase"></i> Experience</h2>
+  <h3>Member Technical | D E Shaw India Pvt Ltd | Oct 2022 - Present</h3>
+  <ul>
+    <li>Supported data platform architecture handling real-time operational data, maintaining >99.9% platform availability.</li>
+    <li>Designed Python automation frameworks reducing storage overhead by ~30% and query time by ~25%.</li>
+    <li>Built CI/CD pipelines with GitHub Actions, reducing manual effort by ~40%.</li>
+    <li>Created Grafana dashboards for proactive monitoring, reducing MTTD by ~35%.</li>
+    <li>Participated in incident response, resolving ~80% issues within SLAs, reducing downtime by ~30%.</li>
+    <li>Authored documentation improving onboarding time by ~25%.</li>
+  </ul>
+  
+  <h3>Application Engineer | Oracle India Pvt Ltd | July 2021 – Sept 2022</h3>
+  <ul>
+    <li>Supported backend services ensuring reliable data handling.</li>
+    <li>Containerized applications with Docker, reducing environment issues by ~30%.</li>
+    <li>Automated deployment workflows, reducing manual errors.</li>
+    <li>Improved system reliability through root cause analysis.</li>
+  </ul>
+
+  <h3>Software Engineer | ATEMCS Technology | June 2019 – June 2021</h3>
+  <ul>
+    <li>Managed Kubernetes-based microservices, improving scalability.</li>
+    <li>Developed Python scripts to manage artifact storage, reducing usage by ~35%.</li>
+    <li>Automated CI/CD pipelines, improving release reliability.</li>
+  </ul>
+</section>
+
+<!-- Projects Section -->
+<section id="projects" class="section">
+  <h2><i class="fas fa-code"></i> Projects</h2>
+  <div class="project">
+    <h3>Data Platform Automation</h3>
+    <p>Automated data retention and cleanup processes in Elasticsearch and Redis, improving performance and storage efficiency.</p>
+  </div>
+  <div class="project">
+    <h3>Monitoring Dashboards</h3>
+    <p>Developed Grafana dashboards for system health monitoring, enabling proactive incident detection.</p>
+  </div>
+  <div class="project">
+    <h3>CI/CD Pipelines</h3>
+    <p>Built and maintained CI/CD pipelines with GitHub Actions and Jenkins, streamlining deployment workflows.</p>
+  </div>
+</section>
+
+<!-- Contact Me Section -->
+<section id="contact" class="section">
+  <h2><i class="fas fa-envelope"></i> Contact Me</h2>
+  <form id="contactForm">
+    <input type="text" id="name" placeholder="Your Name" required />
+    <input type="email" id="email" placeholder="Your Email" required />
+    <textarea id="message" placeholder="Your Message" required></textarea>
+    <button type="submit"><i class="fas fa-paper-plane"></i> Send</button>
+  </form>
+  <div id="formResponse"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
